@@ -1,0 +1,10 @@
+﻿.env
+gmail_token.json
+ms_token_cache.bin
+credentials.json
+*.db
+*.sqlite*
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
